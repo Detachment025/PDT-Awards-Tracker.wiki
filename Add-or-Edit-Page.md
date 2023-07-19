@@ -15,7 +15,7 @@ This section consists of the following options needed to create a PDT or award:
   - `Completed` refers to the notion of whether or not a PDT or award has been announced.
 - First Year Selected & Last Year Selected _(Optional)_
   - `First Year Selected` is used to note the beginning year in which the items are being tracked on
-  - `Last Year Selected` _(Optional)_ is used to note the end year in which the items is being tracked. 
+  - `Last Year Selected` _(Optional)_ is used to note the end year in which the items is being tracked. This feature is useful to track awards or PDTs that have been discontinued. 
   - These options allow for dynamic tracking of items. 
 - Expected Initial ARMS
   - This option is used to track in which the item will be first announced for cadre members to start sending nominations. This can also be used as a suspense date tracker. 
