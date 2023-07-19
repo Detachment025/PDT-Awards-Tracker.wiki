@@ -1,0 +1,3 @@
+![](https://i.imgur.com/xXwr102.png)
+
+You can search for individuals using the search feature. By typing the first, last, or middle name of the person, you can see what awards or PDTs a user has been assigned to in the past. The search results include the award/PDT, term, status, and the name of the person. Note that a person's name with the award or PDT will only pop up once for a given term and the highest status achieved will be shown. This means that if Kyle was nominated and awarded "Test Award" in 2003, then the query "Kyle" would result in a single row that shows Kyle being awarded for the "Test Award" in 2003; the notion of him being awarded is not shown in this example. If Kyle was just nominated, then the result query would only reflect that he was nominated. 
