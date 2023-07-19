@@ -1,8 +1,4 @@
-# Overview Page
-
-***
-
-## Summary Section
+# Summary Section
 
 ![](https://i.imgur.com/s3U3CAA.png)
 ![](https://i.imgur.com/DxtUDre.png)
@@ -22,7 +18,7 @@ magnifying glass icon next to the funnel icon.
 
 ***
 
-## Stats Section
+# Stats Section
 
 ![](https://i.imgur.com/dGh8QAs.png)
 
