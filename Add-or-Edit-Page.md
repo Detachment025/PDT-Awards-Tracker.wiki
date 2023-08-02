@@ -1,6 +1,6 @@
 # Add New Item
 
-![](https://i.imgur.com/qF75LMN.png)
+![](https://i.imgur.com/qhT2hVY.png)
 
 This section consists of the following options needed to create a PDT or award: 
 1. Award/PDT Name
@@ -29,7 +29,7 @@ Once you feel like your input is OK, you may press the `Add` button to add the P
 
 # Item List Section
 
-![](https://i.imgur.com/WCuWwJc.png)
+![](https://i.imgur.com/AQZZMcm.png)
 
 This portion of the page is used to list all of your awards and PDTs you are tracking. Additionally, they are ordered first by their `Expected Initial ARMS`. If an item has the same ARMS month, then the following criteria will apply: `USAFA` tag, `JNAC` tag, their alphabetical order, and their `Completed` status. Note that all completed items will appear at the end of the list. Each item is also shown their tags, if applicable. This section also grants the user the ability to search for a specific item in the list using the search bar at the top. When clicking on a specific item, you can edit the selected item.
 
