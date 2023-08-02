@@ -13,4 +13,4 @@ To import data, press the `Import` button. Pressing the button will prompt you t
 If you would like to start from scratch you may do so by clicking the `Create New Dataset` button. This will create a new slate of information for you to add PDTs and awards to track. 
 
 # Video Demonstration
-Here's a video demonstration on how to install, run, and use the application: 
+Here's a video demonstration on how to install, run, and use the application: [https://youtu.be/M5r1wi7TT5Q](https://youtu.be/M5r1wi7TT5Q)
